@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[61,)"
+license="MIT"
+clientSideOnly=true
+
+[[mods]]
+modId="autoclicker"
+version="1.0.0"
+displayName="Auto Clicker"
+description='''Auto hold klik kiri/kanan dan auto swing pedang.'''
+
+[[dependencies.autoclicker]]
+    modId="forge"
+    mandatory=true
+    versionRange="[61,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.autoclicker]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.11,1.22)"
+    ordering="NONE"
+    side="CLIENT"
